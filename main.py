@@ -1491,7 +1491,7 @@ while 1:
 
                                                                                              
 
- sikerrr V2 [ Discord : cyrozer_ ]
+ sikerrr V2 [ Discord : Tnopss ]
                                                                                
 
  Sms Api: {} 
